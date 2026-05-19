@@ -1,0 +1,14 @@
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\bin\Debug\net8.0\Agent.exe
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\bin\Debug\net8.0\Agent.deps.json
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\bin\Debug\net8.0\Agent.runtimeconfig.json
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\bin\Debug\net8.0\Agent.dll
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\bin\Debug\net8.0\Agent.pdb
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\Agent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\Agent.AssemblyInfoInputs.cache
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\Agent.AssemblyInfo.cs
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\Agent.csproj.CoreCompileInputs.cache
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\Agent.dll
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\refint\Agent.dll
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\Agent.pdb
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\Agent.genruntimeconfig.cache
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Agent\obj\Debug\net8.0\ref\Agent.dll
